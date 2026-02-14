@@ -1,0 +1,44 @@
+@font-face {
+	/* https://www.dafont.com/vcr-osd-mono.font?l[]=10&l[]=1 */
+	font-family: 'vcr';
+	src: url('media/fonts/vcr_osd_mono/VCR_OSD_MONO_1.001.ttf');
+}
+
+:root
+{
+	--home:#0c0;
+	--away:#c00;
+	--background-color: #282828;
+}
+
+body
+{
+	background-color: var(--background-color);
+	color: #FFF;	
+
+	font-family: vcr;
+	text-align: center;
+}
+
+
+
+
+table
+{
+	width: 35%;
+	border-collapse: collapse;
+
+	margin-left: auto;
+	margin-right: auto;
+}
+
+td.away{ color: var(--away); font-weight: bold; }
+td.home{ color: var(--home); font-weight: bold; }
+td{ padding: 4px 0px 4px 0px; }
+
+thead tr { background-color: #4B4B4B; }
+
+th { padding: 7px 0px 7px 0px; }
+tbody tr:nth-child(odd)  { background-color: var(--background-color); }
+tbody tr:nth-child(even) { background-color: #4B4B4B; }
+
